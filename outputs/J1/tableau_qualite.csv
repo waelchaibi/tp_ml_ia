@@ -1,0 +1,8 @@
+contrôle,résultat,décision,justification
+Titres manquants,2 titres manquants ; 0 contenu manquant,"Remplacer le titre manquant par une chaîne vide, conserver l'avis",2 titres sur 30 000. Une suppression ferait perdre l'avis ; laisser le NaN introduirait le mot « nan » au moment de la concaténation.
+Contenus vides,0 contenu vide,Aucune suppression de ligne,Tout avis a un corps de texte. Il n'y a pas de ligne sans signal textuel.
+Doublons exacts,0 doublon exact,Pas de déduplication,Chaque ligne est un avis distinct (label + titre + contenu).
+Domaine du label,"15000 négatifs et 15000 positifs ; 0 valeur hors {0, 1}","Séparation stratifiée ; accuracy lisible, en surveillant le recall des négatifs","Les classes sont équilibrées par construction de l'échantillon. Un classeur naïf vaut 0,50 : l'accuracy se lit sans correction de prévalence."
+Avis de moins de 10 mots,7 avis,Les conserver,"Ce sont des textes courts, pas des valeurs impossibles. Sept lignes ne justifient pas une règle de suppression."
+Longueur de content par classe,négatifs : 420 caractères et 77 mots ; positifs : 390 caractères et 71 mots,Ne pas utiliser la longueur comme seul signal,"Les moyennes sont proches et les distributions se recouvrent. Le signal utile est dans les mots, pas dans la taille du texte."
+Mots vides anglais,« not » est un mot vide : True,Ne pas supprimer les mots vides ; représenter le texte par des unigrammes et des bigrammes,Retirer « not » inverse le sens (« not good » devient « good »). La démonstration est à l'étape 1.3.c.
