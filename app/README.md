@@ -1,6 +1,6 @@
 # Application du projet — Jour 4
 
-Squelette à compléter. **Chaque `TODO 4.x.y` correspond à l'étape 4.x.y du document de TP**, qui donne la consigne détaillée, l'aide et le résultat attendu. Travaillez dans l'ordre 4.1 → 4.6.
+Les étapes 4.1 à 4.6 sont implémentées. Le mode d'emploi complet (installation, exemple `curl`, métriques, limites) est dans le `README.md` à la racine du dépôt. Les commandes ci-dessous se lancent depuis ce dossier `app/`.
 
 ```text
 app/

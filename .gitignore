@@ -9,3 +9,6 @@ wheels/
 .idea
 # Virtual environments
 .venv
+
+# Journal des prédictions, produit par l'API au fil des requêtes
+app/logs/*.csv
